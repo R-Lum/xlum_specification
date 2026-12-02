@@ -20,4 +20,4 @@ options(
 )
 
 # fix Hugo version
-options(blogdown.hugo.version = "0.170.1")
+options(blogdown.hugo.version = "0.171.0")

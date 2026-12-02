@@ -682,7 +682,7 @@ are loosely structured ASCII files without format descriptions.
 
 Measured values are stored in essentially five columns (three columns, but
 total count and count values per cycle include uncertainties), example:
-
+ 
 ```
 Time (s)        Total Count           Counts per Cycle  
 --------   ---------------------   ---------------------
