@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.3)  27 NOV 2026 19:04
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.3)  2 DEC 2026 13:35
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -635,14 +635,14 @@ LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <10> not available
 exlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}]
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <12> not available
 (Font)              Font shape `T1/lmtt/b/n' tried instead on input line 245.
-<img/Curve_Level_Storage_V2.pdf, id=66, 421.575pt x 776.9025pt>
+<img/Curve_Level_Storage_V2.pdf, id=66, 421.34514pt x 776.11557pt>
 File: img/Curve_Level_Storage_V2.pdf Graphic file (type pdf)
 <use img/Curve_Level_Storage_V2.pdf>
 Package pdftex.def Info: img/Curve_Level_Storage_V2.pdf  used on input line 305
 .
-(pdftex.def)             Requested size: 421.57396pt x 776.90059pt.
+(pdftex.def)             Requested size: 421.3441pt x 776.11368pt.
 
-LaTeX Warning: Float too large for page by 160.47058pt on input line 310.
+LaTeX Warning: Float too large for page by 159.68367pt on input line 310.
 
 [3{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/lo
 cal/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}] [4 <./img/Curve_
@@ -690,27 +690,28 @@ Here is how much of TeX's memory you used:
  682396 words of font info for 141 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  83i,11n,93p,1002b,617s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/lo
-cal/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texliv
-e/2026/texmf-dist/fonts/type1/public/lm/lmbxi10.pfb></usr/local/texlive/2026/te
-xmf-dist/fonts/type1/public/lm/lmmi10.pfb></usr/local/texlive/2026/texmf-dist/f
-onts/type1/public/lm/lmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/
-public/lm/lmr12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/l
-mr17.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr7.pfb></u
-sr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmri10.pfb></usr/local/t
-exlive/2026/texmf-dist/fonts/type1/public/lm/lmro10.pfb></usr/local/texlive/202
-6/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2026/texmf-di
-st/fonts/type1/public/lm/lmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/ty
-pe1/public/lm/lmtk10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public
-/lm/lmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtti1
-0.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtto10.pfb></u
-sr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb
-></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10
-.pfb>
-Output written on index.pdf (18 pages, 522298 bytes).
+</usr/local/texlive/2026/texmf-dist/fonts/type1/adobe/sourcecodepro/SourceCod
+ePro-Regular.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx
+10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></u
+sr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbxi10.pfb></usr/local/
+texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi10.pfb></usr/local/texlive/20
+26/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2026/texmf-di
+st/fonts/type1/public/lm/lmr12.pfb></usr/local/texlive/2026/texmf-dist/fonts/ty
+pe1/public/lm/lmr17.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/
+lm/lmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmri10.pf
+b></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmro10.pfb></usr/lo
+cal/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texliv
+e/2026/texmf-dist/fonts/type1/public/lm/lmsy7.pfb></usr/local/texlive/2026/texm
+f-dist/fonts/type1/public/lm/lmtk10.pfb></usr/local/texlive/2026/texmf-dist/fon
+ts/type1/public/lm/lmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/p
+ublic/lm/lmtti10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/
+lmtto10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/sym
+bols/msam10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts
+/symbols/msbm10.pfb>
+Output written on index.pdf (18 pages, 727786 bytes).
 PDF statistics:
- 369 PDF objects out of 1000 (max. 8388607)
- 295 compressed objects within 3 object streams
+ 395 PDF objects out of 1000 (max. 8388607)
+ 314 compressed objects within 4 object streams
  77 named destinations out of 1000 (max. 500000)
  28811 words of extra memory for PDF output out of 29859 (max. 10000000)
 
