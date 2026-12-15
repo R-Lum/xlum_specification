@@ -1,8 +1,8 @@
 ---
 title: "XLUM-file Format Documentation"
 author: "Sebastian Kreutzer, Steve Grehl, Michael Höhne"
-version: "version: 1.1 [2026-12-02]"
-date: "2026-12-02"
+version: "version: 1.1 [2026-12-16]"
+date: "2026-12-16"
 output:
   bookdown::pdf_document2:
      toc: yes
@@ -639,6 +639,61 @@ physical information is stored in the <code>&lt;curve&gt;</code> node.</p>
 </table>
 <p><em>Please note that the attribute <code>sampleCondition</code> is of informative nature, accounting
 for information stored in BIN/BINX-files. The field can be set to <code>NA</code>.</em></p>
+<p>The following optional attributes can be used to describe a region of interest
+(ROI) that applies to all spatially-resolved data in the record:</p>
+<table>
+<caption>Valid ROI attributes</caption>
+<colgroup>
+<col width="15%" />
+<col width="26%" />
+<col width="17%" />
+<col width="23%" />
+<col width="17%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Identifier</th>
+<th align="left">Type</th>
+<th align="left">Allows <code>NA</code>?</th>
+<th align="left">Example</th>
+<th align="left">Information</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">roiBox</td>
+<td align="left"><code>list(positiveInteger)</code></td>
+<td align="left">no</td>
+<td align="left"><code>"1 1 64 64"</code></td>
+<td align="left">bounding box information: <code>x</code> and <code>y</code> of the bottom-left corner, width and height in pixels</td>
+</tr>
+<tr class="even">
+<td align="left">roiMask</td>
+<td align="left"><code>list({0,1})</code></td>
+<td align="left">no</td>
+<td align="left"><code>"0 1 1 1 0"</code></td>
+<td align="left">whether pixels in the bounding box are part of the region of interest</td>
+</tr>
+<tr class="odd">
+<td align="left">roiShape</td>
+<td align="left"><code>string</code></td>
+<td align="left">no</td>
+<td align="left"><code>"rectangle"</code></td>
+<td align="left">one of <code>"rectangle"</code>, <code>"circle"</code> or <code>"custom"</code></td>
+</tr>
+</tbody>
+</table>
+<p>A region of interest is defined as a pixel mask within a rectangular bounding
+box. Pixel coordinates are 1-based, with <code>(1,1)</code> at the bottom-left pixel of
+the image; <code>x</code> increases rightwards and <code>y</code> increases upwards. The bounding
+box defined by <code>roiBox</code> is anchored at its bottom-left corner.
+Each element in <code>roiMask</code> corresponds to one pixel of the bounding box in
+column-major order, starting from the bottom-left corner, moving left to right
+from the bottom row, then upwards. It is not required that the number of
+elements in <code>roiMask</code> matches <code>width * height</code> of the bounding box: if shorter,
+missing elements are assumed to be <code>1</code>s; elements in excess are ignored.</p>
+<p><em>Please note that the attribute <code>roiShape</code> is of informative nature, and makes
+no claims that the pixels in <code>roiMask</code> correspond to the stated shape.</em></p>
 </div>
 <div id="example-1" class="section level3" number="3.2.2">
 <h3><span class="header-section-number">3.2.2</span> Example</h3>

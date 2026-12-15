@@ -1,6 +1,6 @@
 ---
 title: "v1.1"
-date: "2026-11-24"
+date: "2026-12-15"
 draft: false
 --- 
   

@@ -1,6 +1,6 @@
 ---
 title: "v1.1"
-date: "2026-11-24"
+date: "2026-12-15"
 draft: false
 --- 
 
@@ -134,6 +134,42 @@ draft: false
             &lt;xs:enumeration value=&quot;Nat.+Dose(Bleach)&quot;/&gt;
             &lt;xs:enumeration value=&quot;Dose&quot;/&gt;
             &lt;xs:enumeration value=&quot;Background&quot;/&gt;
+          &lt;/xs:restriction&gt;
+        &lt;/xs:simpleType&gt;
+      &lt;/xs:attribute&gt;
+      &lt;xs:attribute name=&quot;roiBox&quot; use=&quot;optional&quot;&gt;
+        &lt;xs:simpleType&gt;
+          &lt;xs:restriction&gt;
+            &lt;xs:simpleType&gt;
+              &lt;xs:list itemType=&quot;xs:positiveInteger&quot;/&gt;
+            &lt;/xs:simpleType&gt;
+            &lt;xs:length value=&quot;4&quot;/&gt;
+          &lt;/xs:restriction&gt;
+        &lt;/xs:simpleType&gt;
+      &lt;/xs:attribute&gt;
+      &lt;xs:attribute name=&quot;roiMask&quot; use=&quot;optional&quot;&gt;
+        &lt;xs:simpleType&gt;
+          &lt;xs:restriction&gt;
+            &lt;xs:simpleType&gt;
+              &lt;xs:list&gt;
+                &lt;xs:simpleType&gt;
+                  &lt;xs:restriction base=&quot;xs:integer&quot;&gt;
+                    &lt;xs:enumeration value=&quot;0&quot;/&gt;
+                    &lt;xs:enumeration value=&quot;1&quot;/&gt;
+                  &lt;/xs:restriction&gt;
+                &lt;/xs:simpleType&gt;
+              &lt;/xs:list&gt;
+            &lt;/xs:simpleType&gt;
+            &lt;xs:minLength value=&quot;1&quot;/&gt;
+          &lt;/xs:restriction&gt;
+        &lt;/xs:simpleType&gt;
+      &lt;/xs:attribute&gt;
+      &lt;xs:attribute name=&quot;roiShape&quot; use=&quot;optional&quot;&gt;
+        &lt;xs:simpleType&gt;
+          &lt;xs:restriction base=&quot;xs:string&quot;&gt;
+            &lt;xs:enumeration value=&quot;rectangle&quot;/&gt;
+            &lt;xs:enumeration value=&quot;circle&quot;/&gt;
+            &lt;xs:enumeration value=&quot;custom&quot;/&gt;
           &lt;/xs:restriction&gt;
         &lt;/xs:simpleType&gt;
       &lt;/xs:attribute&gt;

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.3)  2 DEC 2026 13:35
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.3)  16 DEC 2026 00:14
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -671,23 +671,23 @@ Overfull \hbox (7.5606pt too wide) in paragraph at lines 488--489
 \T1/lmtt/m/n/10 sampleCondition 
  []
 
-[6] [7] [8]
-Overfull \hbox (33.56389pt too wide) in paragraph at lines 730--730
+[6] [7] [8] [9]
+Overfull \hbox (33.56389pt too wide) in paragraph at lines 788--788
 []|\T1/lmtt/m/n/10 "10.1016/j.radmeas.2017.02.003"|  
  []
 
-[9] [10] [11] [12] [13] [14] [15] [16] [17] [18] (./index.aux)
+[10] [11] [12] [13] [14] [15] [16] [17] [18] (./index.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 16348 strings out of 467050
- 263423 string characters out of 5406307
- 781371 words of memory out of 5000000
- 45281 multiletter control sequences out of 15000+600000
- 682396 words of font info for 141 fonts, out of 8000000 for 9000
+ 16352 strings out of 467050
+ 263458 string characters out of 5406307
+ 783455 words of memory out of 5000000
+ 45282 multiletter control sequences out of 15000+600000
+ 682479 words of font info for 142 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  83i,11n,93p,1002b,617s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/adobe/sourcecodepro/SourceCod
@@ -708,10 +708,10 @@ ublic/lm/lmtti10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/
 lmtto10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/sym
 bols/msam10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts
 /symbols/msbm10.pfb>
-Output written on index.pdf (18 pages, 727786 bytes).
+Output written on index.pdf (18 pages, 730510 bytes).
 PDF statistics:
- 395 PDF objects out of 1000 (max. 8388607)
- 314 compressed objects within 4 object streams
- 77 named destinations out of 1000 (max. 500000)
+ 396 PDF objects out of 1000 (max. 8388607)
+ 315 compressed objects within 4 object streams
+ 78 named destinations out of 1000 (max. 500000)
  28811 words of extra memory for PDF output out of 29859 (max. 10000000)
 
