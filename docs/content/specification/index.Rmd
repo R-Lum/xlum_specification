@@ -284,7 +284,31 @@ Valid entries for `sampleCondition` are given in the following table:
 *Please note that the attribute `sampleCondition` is of informative nature, accounting
 for information stored in BIN/BINX-files. The field can be set to `NA`.*
 
-### Example 
+The following optional attributes can be used to describe a region of interest
+(ROI) that applies to all spatially-resolved data in the record:
+
+  |Identifier | Type              |Allows `NA`? | Example         |Information  |
+  |:----------|:------------------|:------------|:----------------|:------------|
+  |roiBox     |`list(positiveInteger)`|no       | `"1 1 64 64"`   | bounding box information: `x` and `y` of the bottom-left corner, width and height in pixels |
+  |roiMask    |`list({0,1})`      |no           | `"0 1 1 1 0"`   | whether pixels in the bounding box are part of the region of interest |
+  |roiShape   |`string`           |no           | `"rectangle"`   | one of `"rectangle"`, `"circle"` or `"custom"` |
+
+  Table: Valid ROI attributes
+
+A region of interest is defined as a pixel mask within a rectangular bounding
+box. Pixel coordinates are 1-based, with `(1,1)` at the bottom-left pixel of
+the image; `x` increases rightwards and `y` increases upwards. The bounding
+box defined by `roiBox` is anchored at its bottom-left corner.
+Each element in `roiMask` corresponds to one pixel of the bounding box in
+column-major order, starting from the bottom-left corner, moving left to right
+from the bottom row, then upwards. It is not required that the number of
+elements in `roiMask` matches `width * height` of the bounding box: if shorter,
+missing elements are assumed to be `1`s; elements in excess are ignored.
+
+*Please note that the attribute `roiShape` is of informative nature, and makes
+no claims that the pixels in `roiMask` correspond to the stated shape.*
+
+### Example
 
 The following example consists of two records.
 
