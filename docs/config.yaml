@@ -5,6 +5,7 @@ languages:
     locale: en-US
 title: XLUM-specification
 theme: hugo-lithium
+buildFuture: true
 googleAnalytics: ''
 disqusShortname: ''
 security:
