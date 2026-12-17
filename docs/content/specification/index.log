@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.3)  16 DEC 2026 00:49
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.3)  18 DEC 2026 00:53
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -623,37 +623,32 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 al/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc} <../../themes/hugo-lit
 hium/static/images/logo.png>]
 LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 1
-50.
+51.
 (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <10> not available
-(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 163.
+(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 164.
 [2
 
 {/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}{/usr/local/t
 exlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}]
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <12> not available
-(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 245.
+(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 246.
 <img/Curve_Level_Storage_V2.pdf, id=66, 421.34514pt x 776.11557pt>
 File: img/Curve_Level_Storage_V2.pdf Graphic file (type pdf)
 <use img/Curve_Level_Storage_V2.pdf>
-Package pdftex.def Info: img/Curve_Level_Storage_V2.pdf  used on input line 305
+Package pdftex.def Info: img/Curve_Level_Storage_V2.pdf  used on input line 306
 .
 (pdftex.def)             Requested size: 421.3441pt x 776.11368pt.
 
-LaTeX Warning: Float too large for page by 159.68367pt on input line 310.
+LaTeX Warning: Float too large for page by 159.68367pt on input line 311.
 
 [3{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/lo
 cal/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}] [4 <./img/Curve_
 Level_Storage_V2.pdf>]
-Overfull \hbox (29.83812pt too wide) in paragraph at lines 384--385
+Overfull \hbox (29.83812pt too wide) in paragraph at lines 385--386
 \T1/lmtt/m/n/10 YYYY-MM-DDThh:mm:ss[.mmm]Z 
- []
-
-
-Overfull \hbox (4.84247pt too wide) in paragraph at lines 388--388
-[]|\T1/lmtt/m/n/10 list(double)|  
  []
 
 
@@ -666,13 +661,18 @@ Overfull \hbox (4.84247pt too wide) in paragraph at lines 390--390
 []|\T1/lmtt/m/n/10 list(double)|  
  []
 
+
+Overfull \hbox (4.84247pt too wide) in paragraph at lines 391--391
+[]|\T1/lmtt/m/n/10 list(double)|  
+ []
+
 [5]
-Overfull \hbox (7.5606pt too wide) in paragraph at lines 488--489
+Overfull \hbox (7.5606pt too wide) in paragraph at lines 489--490
 \T1/lmtt/m/n/10 sampleCondition 
  []
 
 [6] [7] [8] [9]
-Overfull \hbox (33.56389pt too wide) in paragraph at lines 788--788
+Overfull \hbox (33.56389pt too wide) in paragraph at lines 789--789
 []|\T1/lmtt/m/n/10 "10.1016/j.radmeas.2017.02.003"|  
  []
 
@@ -708,7 +708,7 @@ ublic/lm/lmtti10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/
 lmtto10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/sym
 bols/msam10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts
 /symbols/msbm10.pfb>
-Output written on index.pdf (18 pages, 730510 bytes).
+Output written on index.pdf (18 pages, 730748 bytes).
 PDF statistics:
  396 PDF objects out of 1000 (max. 8388607)
  315 compressed objects within 4 object streams
